@@ -1,0 +1,5 @@
+toolchain/
+build/
+__pycache__/
+# your own copy of the game, if you keep it here: put it in game/
+game/
